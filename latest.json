@@ -1,10 +1,10 @@
 {
-    "version":  "3.2554.1213",
-    "pub_date":  "2026-12-29T20:14:59Z",
+    "version":  "3.2554.1233",
+    "pub_date":  "2026-12-29T20:34:49Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVEE3bVJjWlZsdW5vc0laWjhXeVZPcjJMN0hDUjBoaVRJUm5mNHRHVC9scW9ZYm4vUzBKSjNBNHlxanRNQ1h3QitlNzJ6UEtVaVZQTWprMWpGTTZ2UFRObzlwcG9VbEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc1MjkxCWZpbGU6U29mdFByb2plY3RvciAzXzMuMjU1NC4xMjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjI1NTQuMTIxMwo5TVl6eVYvU1lHcHN6aWFpcUJOMWFudjl0eGUxS3ZSdC9BSjFkT0lWVEV3b2NFZmpOWTJ0V1Y3R1pHOWF1bHlWNXpMMUkzZGFibmlDZ21LODRnK3RBZz09Cg==",
-                                             "url":  "https://raw.githubusercontent.com/Dmytro-998/SoftProjector-3-downloads/main/SoftProjector-3-3.2554.1213.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVEE3bVJjWlZsdXZUSHlxWklGVHNzeEc3RmtoOEFjOElYOGd2ZGNWaGRyb3JOZSsrNUtyTkUxczRlem9FeXN1UFJZOW1OMDdxbXRzZ1VJNk1MTmNNRUlHZ2E0cWk0aFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTc2NDc5CWZpbGU6U29mdFByb2plY3RvciAzXzMuMjU1NC4xMjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjI1NTQuMTIzMwpwSGpkdThWS0tvUXZhQjBsTlZqb3FOTkFuZ0tIMVpMNERWRjQ1MUdNUlBLZDIrR0NMMFBVenU1bDJOUUVtNFFwc2lBa0ZtS0Rva09WWEpLbytocWtDZz09Cg==",
+                                             "url":  "https://raw.githubusercontent.com/Dmytro-998/SoftProjector-3-downloads/main/SoftProjector-3-3.2554.1233.exe"
                                          }
                   }
 }

@@ -2,7 +2,7 @@
 
 Программа для показа песен, Библии и презентаций на служении. Windows 10 и 11, 64 бита.
 
-**[Скачать установщик](https://github.com/Dmytro-998/SoftProjector-3-downloads/raw/main/SoftProjector-3-3.2554.1213.exe)** (сборка от 29.12.2026)
+**[Скачать установщик](https://github.com/Dmytro-998/SoftProjector-3-downloads/raw/main/SoftProjector-3-3.2554.1233.exe)** (сборка от 29.12.2026)
 
 Это пробная, неофициальная версия. Её делают не авторы исходного SoftProjector, вопросы и ошибки к ним не относятся.
 
