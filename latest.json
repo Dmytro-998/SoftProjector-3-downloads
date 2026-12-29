@@ -1,0 +1,10 @@
+{
+    "version":  "3.2554.1161",
+    "pub_date":  "2026-12-29T19:22:53Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVEE3bVJjWlZsdXVadUJERHo3WXhFd3VBY1VnY3AxUU5ZMC9iY2Rtd2xIelB0eGRmZjE0aEE5N2xpL1NUZ21uQW1WZjdCZ01iODZhMHprSU1GY3ozMTFnT1dXUytpc1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTcyMTcxCWZpbGU6U29mdFByb2plY3RvciAzXzMuMjU1NC4xMTYxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjozLjI1NTQuMTE2MQpOZXdkeDJLTURteElPRjh0MVZBL3hhd3ZqanJ6MXlBeVFMMjBxQnlhUTRMTG8xaGsrczBGWXZ0NEVyZTJuOVJZK3RJY1c1THdNNUVERWd2ZUp5VGFCZz09Cg==",
+                                             "url":  "https://raw.githubusercontent.com/Dmytro-998/SoftProjector-3-downloads/main/SoftProjector-3-3.2554.1161.exe"
+                                         }
+                  }
+}
